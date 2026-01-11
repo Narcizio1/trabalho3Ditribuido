@@ -17,7 +17,6 @@ class TreinoService:
         db["treinos"].append(treino.model_dump())
         db["counters"]["treino_id"] += 1
 
-        # Vincular treino ao aluno
         if aluno_id:
             for aluno in db["alunos"]:
                 if aluno["id"] == aluno_id:
@@ -34,3 +33,10 @@ class TreinoService:
             t for t in Database.load()["treinos"]
             if t["aluno_id"] == aluno_id
         ]
+    
+    def buscar_por_id(self, treino_id: int):
+        db = Database.load()
+        for treino in db["treinos"]:
+            if treino["id"] == treino_id:
+                return treino
+        return None

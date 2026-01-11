@@ -6,8 +6,18 @@ service = TreinoService()
 
 
 @router.post("/")
-def criar_treino(nome: str, descricao: str, instrutor_id: int):
-    return service.criar_treino(nome, descricao, instrutor_id)
+def criar_treino(
+    nome: str,
+    descricao: str,
+    aluno_id: int | None = None,
+    instrutor_id: int | None = None
+):
+    return service.criar_treino(
+        nome=nome,
+        descricao=descricao,
+        aluno_id=aluno_id,
+        instrutor_id=instrutor_id
+    )
 
 
 @router.get("/")
