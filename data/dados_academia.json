@@ -1,0 +1,136 @@
+{
+  "alunos": [
+    {
+      "id": 1,
+      "nome": "Matheus",
+      "idade": 26,
+      "treinos": [
+        7
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Mateus",
+      "idade": 20,
+      "treinos": []
+    },
+    {
+      "id": 3,
+      "nome": "Marcos",
+      "idade": 30,
+      "treinos": [
+        9
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "João",
+      "idade": 22,
+      "treinos": []
+    },
+    {
+      "id": 5,
+      "nome": "Carlos",
+      "idade": 21,
+      "treinos": []
+    },
+    {
+      "id": 6,
+      "nome": "Robson",
+      "idade": 30,
+      "treinos": []
+    }
+  ],
+  "instrutores": [
+    {
+      "id": 1,
+      "nome": "Carlos Silva",
+      "especialidade": "Musculação"
+    },
+    {
+      "id": 2,
+      "nome": "Ana Souza",
+      "especialidade": "Treinamento Funcional"
+    },
+    {
+      "id": 3,
+      "nome": "Marcos Lima",
+      "especialidade": "CrossFit"
+    },
+    {
+      "id": 4,
+      "nome": "Jefferson",
+      "especialidade": "35"
+    }
+  ],
+  "treinos": [
+    {
+      "id": 1,
+      "nome": "Agachamento",
+      "descricao": "Agachar com barra nas costas",
+      "aluno_id": 1,
+      "instrutor_id": 1
+    },
+    {
+      "id": 2,
+      "nome": "Supino",
+      "descricao": "Deitar e empurrar barra para cima",
+      "aluno_id": 1,
+      "instrutor_id": 2
+    },
+    {
+      "id": 3,
+      "nome": "Levantamento Terra",
+      "descricao": "Levantar barra do chão até a altura dos quadris",
+      "aluno_id": 2,
+      "instrutor_id": 1
+    },
+    {
+      "id": 4,
+      "nome": "Desenvolvimento de Ombros",
+      "descricao": "Empurrar halteres acima da cabeça",
+      "aluno_id": 1,
+      "instrutor_id": 2
+    },
+    {
+      "id": 5,
+      "nome": "Rosca Direta",
+      "descricao": "Flexionar os braços com halteres",
+      "aluno_id": 2,
+      "instrutor_id": 2
+    },
+    {
+      "id": 6,
+      "nome": "Puxada na Barra Fixa",
+      "descricao": "Puxar o corpo para cima na barra fixa",
+      "aluno_id": 1,
+      "instrutor_id": 1
+    },
+    {
+      "id": 7,
+      "nome": "Perna",
+      "descricao": "Treino de perna",
+      "aluno_id": 1,
+      "instrutor_id": 1
+    },
+    {
+      "id": 8,
+      "nome": "Treino de Abdômen",
+      "descricao": "Exercícios focados no abdômen",
+      "aluno_id": 2,
+      "instrutor_id": 3
+    },
+    {
+      "id": 9,
+      "nome": "Abdominal",
+      "descricao": "Treino de abdominal",
+      "aluno_id": 3,
+      "instrutor_id": 3
+    }
+  ],
+  "counters": {
+    "aluno_id": 7,
+    "instrutor_id": 5,
+    "treino_id": 10
+  }
+}
